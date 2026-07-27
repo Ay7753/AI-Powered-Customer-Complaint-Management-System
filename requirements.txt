@@ -1,0 +1,48 @@
+# Workspace combined requirements (backend). For frontend deps see `frontend/requirements.txt`.
+# To install backend Python packages:
+#   python -m pip install -r requirements.txt
+
+# Core web framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# Data and ORM
+sqlalchemy==2.0.36
+alembic==1.11.1
+
+# Validation / env
+pydantic==2.9.2
+python-dotenv==1.0.1
+
+# File uploads / HTTP
+python-multipart==0.0.9
+httpx==0.28.1
+
+# Database drivers (install only the one you need)
+psycopg2-binary==2.9.7  # Postgres driver
+pymysql==1.0.3          # MySQL driver (alternative)
+
+# Utilities
+sqlalchemy-utils==0.40.0
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+
+# Optional - add if you use caching or password hashing
+redis==4.9.0
+passlib[bcrypt]==1.7.4
+
+# Frontend (Node) - informational only. To install frontend packages run:
+#   cd frontend && npm install
+# Recommended Node >= 18.x
+# Packages (from frontend/package.json):
+# react@^18.3.1
+# react-dom@^18.3.1
+# axios@^1.7.1
+# @reduxjs/toolkit@*
+# react-redux@*
+# redux@*
+# Dev dependencies:
+# @vitejs/plugin-react@^4.3.1
+# vite@^5.4.10

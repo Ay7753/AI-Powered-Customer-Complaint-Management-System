@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+env/
+
+# Backend env files
+/backend/.env
+/backend/.env.local
+/backend/.env.*
+
+# Node
+node_modules/
+dist/
+
+# Editor
+.vscode/
+.idea/

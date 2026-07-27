@@ -1,0 +1,25 @@
+# Frontend requirements / install notes
+# Node version recommendation
+node >= 18.x
+
+# Install frontend dependencies
+# From project root run:
+#   cd frontend
+#   npm install
+
+# Packages (from package.json)
+react@^18.3.1
+react-dom@^18.3.1
+axios@^1.7.1
+@reduxjs/toolkit@*
+react-redux@*
+redux@*
+
+# Dev dependencies
+@vitejs/plugin-react@^4.3.1
+vite@^5.4.10
+
+# To run dev server:
+#   npm run dev
+# To build:
+#   npm run build
